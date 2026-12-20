@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <header>
+            <h1>ROCK PAPER SCISSORS</h1>
+            <p>Challenge Your AI Friend!</p>
+        </header>
+
+        <section class="battle-area">
+
+            <!-- Player -->
+
+            <div class="player-area">
+
+                <h2>PLAYER</h2>
+
+                <div class="camera-container">
+
+                    <img
+                        id="camera-feed"
+                        src="/video_feed"
+                        alt="Camera"
+                    >
+
+                    <div id="camera-placeholder">
+                        Camera Connecting...
+                    </div>
+
+                </div>
+
+                <div class="hand-display" id="player-hand">?</div>
+
+                <p id="player-move">Waiting...</p>
+
+            </div>
+
+            <div class="vs">VS</div>
+
+            <!-- AI opponent -->
+
+            <div class="ai-area">
+
+                <h2>AI OPPONENT</h2>
+
+                <img
+                    id="ai-character"
+                    src="image/idle.png"
+                    alt="AI Character"
+                >
+
+                <div class="hand-display" id="ai-hand">?</div>
+
+                <p id="ai-move">Waiting...</p>
+
+            </div>
+
+        </section>
+
+        <!-- Countdown -->
+
+        <section class="countdown-area">
+
+            <p id="countdown-label">READY TO PLAY?</p>
+
+            <div id="countdown-display">3</div>
+
+        </section>
+
+        <!-- Result -->
+
+        <section class="result-area">
+
+            <h2 id="result">READY TO PLAY?</h2>
+
+            <p id="status">Show your hand to start!</p>
+
+        </section>
+
+        <!-- Score -->
+
+        <section class="score-area">
+
+            <div class="score-card win">
+                <h3>WIN</h3>
+                <p id="win-score">0</p>
+            </div>
+
+            <div class="score-card draw">
+                <h3>DRAW</h3>
+                <p id="draw-score">0</p>
+            </div>
+
+            <div class="score-card lose">
+                <h3>LOSE</h3>
+                <p id="lose-score">0</p>
+            </div>
+
+        </section>
+
+        <!-- Statistics -->
+
+        <section class="stats-area">
+
+            <p>
+                Win Rate:
+                <span id="win-rate">0%</span>
+            </p>
+
+            <p>
+                Current Streak:
+                <span id="streak">0</span>
+            </p>
+
+            <p>
+                Best Streak:
+                <span id="best-streak">0</span>
+            </p>
+
+        </section>
+    <button id="start-btn">START GAME</button>
+        <button id="restart-btn">
+            RESTART GAME
+        </button>
+
+        <footer>
+            <p>AI Rock Paper Scissors Project</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
